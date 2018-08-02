@@ -1,0 +1,1 @@
+Repository just for a project from school. Run Main.java
